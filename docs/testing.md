@@ -22,7 +22,7 @@ This guide covers:
 
 ## 2. Installing
 
-Once the first release is out, get the installer for your system from the [download page](https://khataos.org/download/) and follow its steps. Until then, or to test the newest code, build KhataOS from source. If you're not comfortable with that, ask a developer friend.
+Start from the [download page](https://khataos.org/download/): get the installer for your system and follow its steps. The [install guide](guide/install.md) explains the warnings Windows and macOS show for unsigned files. To test the newest code instead, build KhataOS from source. If you're not comfortable with that, ask a developer friend.
 
 1. Install [Rust](https://rustup.rs) (1.85 or newer), Node 22 and [pnpm](https://pnpm.io).
    - Windows: also install the Microsoft C++ Build Tools and WebView2, as Tauri's prerequisites page explains.
@@ -42,7 +42,7 @@ Once the first release is out, get the installer for your system from the [downl
 
 Phones and tablets (Android, iOS): see [`docs/mobile.md`](mobile.md). A Bluetooth keyboard works there as on a PC.
 
-To report which version you tested, run `git rev-parse --short HEAD` in the `khataos` folder and copy the result.
+To report which version you tested, give the release name (for example `v0.1.0-alpha.1`) if you used an installer. If you built from source, run `git rev-parse --short HEAD` in the `khataos` folder and copy the result.
 
 ## 3. Your first test company
 
@@ -115,3 +115,4 @@ Issues and discussions are public, and they stay public. Never post or attach:
 - real invoice, return or salary figures.
 
 If you post something by mistake, edit it out at once and tell us, so a maintainer can delete it from the history.
+
